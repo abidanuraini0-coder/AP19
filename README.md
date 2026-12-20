@@ -83,4 +83,4 @@ Penggunaan panel bersarang, BorderLayout, GridLayout, dan JScrollPane membuat ta
 
 ## Referensi Dokumentasi
 
-[Dokumen pendukung](https://docs.google.com/document/d/1yAu_Nk9J4WQQY0r91mKeXa9SgXq3VR4turJsMSH1nkA/edit?usp=sharing)
+https://docs.google.com/document/d/1yAu_Nk9J4WQQY0r91mKeXa9SgXq3VR4turJsMSH1nkA/edit?usp=sharing
