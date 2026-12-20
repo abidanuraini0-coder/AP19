@@ -63,21 +63,27 @@ dan validasi berlapis antara View dan Model.
 Simpan screenshot dengan nama:
 `screenshot/error-nama-kosong.png`
 
-![Error nama kosong](![alt text](<no name.png>)
+<img width="1115" height="767" alt="no name" src="https://github.com/user-attachments/assets/b0055b89-5868-47de-82f7-3745aecceeee" />
+
 
 ### 2. Error Nama Duplikat
 
 Simpan screenshot dengan nama:
 `screenshot/error-nama-duplikat.png`
 
-![Error nama duplikat](![alt text](doublee.png)
+<img width="437" height="773" alt="Screenshot 2026-12-03 201414" src="https://github.com/user-attachments/assets/cf79722a-8425-46d3-86c3-e13848c4c6f2" />
+
 
 ### 3. Berhasil Menambahkan Karakter
 
 Simpan screenshot dengan nama:
 `screenshot/sukses-karakter-baru.png`
 
-![Karakter baru](![alt text](7.png)
+<img width="1278" height="935" alt="Screenshot 2026-12-03 200529" src="https://github.com/user-attachments/assets/002cc8e4-a5a5-4ebb-ad2b-0942987b83e9" />
+
+<img width="1912" height="951" alt="7" src="https://github.com/user-attachments/assets/9dfb4d33-8ef7-45d8-9f10-77f497a02c13" />
+
+
 
 ## Kompromi Sementara
 
